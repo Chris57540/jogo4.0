@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Jogo do número Secreto</title>
+        <link rel="stylesheet" href="style.css">
+    
+    </head>
+    <body>
+        <h1>bem vindo ao jogo do número secreto!</h1>
+        <h2>chute e veja sua sorte</h2>
+
+        <div class="resultado" id="teste">
+            <input type="number" id="chute" placeholder="Vai chuta ai eu DUVIDO">
+            <p id="batata">o resultado é:</p>
+            <img id="cabra" src="https://wallpapers.com/images/hd/undertale-background-6j899qeiu0xjrq0o.jpg" alt="">
+        </div>
+        
+        <div class="botao">
+            <p>Escolha um número entre 1 e 10</p>
+            <button onclick="start()">Start</button>
+            <button onclick="reset()">Reset</button>
+        </div>
+
+        <audio id="acerto" src="som1.mp3"></audio>
+        <audio id="erro" src="som2.mp3"></audio>
+        <audio id="load" src="som3.mp3"></audio>
+        <audio id="gameover" src="som4.mp3"></audio>
+        <script src="script.js"></script>
+    </body>
+</html>
